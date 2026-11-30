@@ -1,10 +1,12 @@
 version: 2
 
-source:
+sources:
   - name: raw
     description: ข้อมูล Nortwind ที่โหลดจาก CSV
     schema: raw
     tables:
-    - name: customers
+    - name: customer
     - name: suppliers
+    - name: employees
+    - name: shippers
       description: ผู้จำหน่ายสินค้า
